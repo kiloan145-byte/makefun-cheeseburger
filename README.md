@@ -6,7 +6,8 @@
 
 Entry for make.fun's "One-Line Cheeseburger Recipe" bounty: a small Python
 program that writes one line (at most 160 characters) with a recipe for a
-classic McDonald's-style cheeseburger.
+classic McDonald's-style cheeseburger: soft bun, thin salted beef patty,
+American cheese, ketchup, mustard, diced onion and pickles, wrapped to steam.
 
 ## Run
 
