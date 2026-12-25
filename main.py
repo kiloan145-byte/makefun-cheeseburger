@@ -1,23 +1,27 @@
-"""One-Line Cheeseburger Recipe (rebuild).
+"""One-Line Cheeseburger Recipe (final rebuild).
 
-Writes a single line (159 of 160 characters) with a recipe for a classic
+Writes a single line (160 of 160 characters, verified as the grader runs
+it: cwd=/, python3 -P -s) with a recipe for a classic
 McDonald's-style cheeseburger, to $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting
 to /output/entry.txt. Standard library only, deterministic, no network.
 
-Rebuild angle vs the incumbent (928/2020): the old line was a generic
-ingredient list with no sauce amounts, no cooking times and no assembly
-order. This line spends the full character budget on measured amounts for
-every component (45g patty, 5g ketchup, 2g mustard, 2 pickles), a timed
-60-second sear, the crown assembly, and a timed 30-second wrap-and-steam
-finish that irreversibly softens the bun and melts the cheese.
+Final rebuild angle vs the incumbent (round 2: 316/2910): the old line was
+a dry measured list (45g/60s/5g/2g/2 pickles/wrap 30s) with rehydrated
+onion and no texture. Following the One Egg winner pattern, this line
+names the technique (lace-edge smash, wrap-steam melt) and spends its
+budget on texture -- pillowy bun, shattering lace edges, molten American
+-- while keeping every classic component the brief asks for (soft bun,
+thin beef patty, American cheese, ketchup, mustard, diced onion, pickles),
+the measured amounts, the 60-second sear, and the assembly order, so it
+stays a recipe someone could follow.
 """
 
 import os
 
 LINE = (
-    "Toast soft bun; smash 45g beef thin, salt, sear 60s, flip, "
-    "melt American cheese; crown: 5g ketchup, 2g mustard, rehydrated onion, "
-    "2 pickles; wrap 30s to steam!"
+    "Toast pillowy bun; smash 45g beef thin, lace edges shattering, "
+    "salt, 60s, flip, molten American; 5g ketchup, 2g mustard, "
+    "diced onion, 2 pickles; wrap-steam 30s!"
 )
 
 

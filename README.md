@@ -6,11 +6,12 @@
 
 Entry for make.fun's "One-Line Cheeseburger Recipe" bounty: a small Python
 program that writes one line (at most 160 characters) with a recipe for a
-classic McDonald's-style cheeseburger: soft bun, thin salted beef patty,
-American cheese, ketchup, mustard, diced onion and pickles, wrapped to steam.
-Rebuild: measured amounts for every component (45g patty, 5g ketchup, 2g
-mustard, 2 pickles), a timed 60-second sear, rehydrated onion on the crown,
-and a timed 30-second wrap-and-steam finish, in 159 of 160 characters.
+classic McDonald's-style cheeseburger. Final rebuild, "Lace-Edge Steam-Melt
+Cheeseburger": a pillowy toasted bun, 45g of beef smashed thin so its lace
+edges shatter, salted and seared 60 seconds, flipped under molten American
+cheese, then 5g ketchup, 2g mustard, diced onion and 2 pickles, wrapped to
+steam for 30 seconds -- every classic component, measured amounts and
+assembly order, in exactly 160 characters.
 
 ## Run
 
