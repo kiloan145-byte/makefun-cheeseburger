@@ -1,18 +1,23 @@
-"""One-Line Cheeseburger Recipe.
+"""One-Line Cheeseburger Recipe (rebuild).
 
-Writes a single line (at most 160 characters) with a recipe for a classic
+Writes a single line (159 of 160 characters) with a recipe for a classic
 McDonald's-style cheeseburger, to $MAKEFUN_OUTPUT_DIR/entry.txt, defaulting
 to /output/entry.txt. Standard library only, deterministic, no network.
-The wrap-and-steam finish is the classic fast-food touch: it softens the
-bun and melts the cheese into the patty.
+
+Rebuild angle vs the incumbent (928/2020): the old line was a generic
+ingredient list with no sauce amounts, no cooking times and no assembly
+order. This line spends the full character budget on measured amounts for
+every component (45g patty, 5g ketchup, 2g mustard, 2 pickles), a timed
+60-second sear, the crown assembly, and a timed 30-second wrap-and-steam
+finish that irreversibly softens the bun and melts the cheese.
 """
 
 import os
 
 LINE = (
-    "Toast a soft bun; sear a thin salted 45g beef patty crisp-edged, "
-    "melt American cheese over it, add ketchup, mustard, diced onion, "
-    "2 pickles; wrap to steam."
+    "Toast soft bun; smash 45g beef thin, salt, sear 60s, flip, "
+    "melt American cheese; crown: 5g ketchup, 2g mustard, rehydrated onion, "
+    "2 pickles; wrap 30s to steam!"
 )
 
 
